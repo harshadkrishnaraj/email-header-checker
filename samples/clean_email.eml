@@ -1,0 +1,20 @@
+Return-Path: <notifications@example.org>
+Received: from mx1.receiver.test (mx1.receiver.test [192.0.2.50])
+	by mailstore.receiver.test with ESMTPS id abc12345
+	for <analyst@receiver.test>; Fri, 27 Nov 2026 10:15:00 -0700
+Received: from outbound1.example.org (outbound1.example.org [198.51.100.12])
+	by mx1.receiver.test with ESMTPS id def67890
+	for <analyst@receiver.test>; Fri, 27 Nov 2026 10:14:58 -0700
+Authentication-Results: mx1.receiver.test;
+	spf=pass (sender IP is 198.51.100.12) smtp.mailfrom=example.org;
+	dkim=pass header.d=example.org;
+	dmarc=pass action=none header.from=example.org
+From: Example Security Team <notifications@example.org>
+To: Analyst <analyst@receiver.test>
+Subject: Weekly Maintenance Window Notice
+Date: Fri, 27 Nov 2026 10:14:55 -0700
+Message-ID: <20261127101455.001@example.org>
+
+Hello,
+
+This is a routine maintenance notification.

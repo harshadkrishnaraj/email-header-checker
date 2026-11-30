@@ -1,0 +1,19 @@
+Return-Path: <bounce@untrusted-mailer.test>
+Received: from mx1.receiver.test (mx1.receiver.test [192.0.2.50])
+	by mailstore.receiver.test with ESMTPS id xyz98765
+	for <analyst@receiver.test>; Fri, 27 Nov 2026 11:02:10 -0700
+Received: from relay9.untrusted-mailer.test (relay9.untrusted-mailer.test [203.0.113.88])
+	by mx1.receiver.test with ESMTP id uvw45678
+	for <analyst@receiver.test>; Fri, 27 Nov 2026 11:02:08 -0700
+Authentication-Results: mx1.receiver.test;
+	spf=fail (mx1.receiver.test: domain of notifications@example.org does not designate 203.0.113.88 as permitted sender);
+	dkim=none;
+	dmarc=fail action=quarantine header.from=example.org
+From: Example Billing <billing@example.org>
+Reply-To: support@urgent-billing-help.test
+To: Analyst <analyst@receiver.test>
+Subject: Action Required: Overdue Invoice #8841
+Date: Fri, 27 Nov 2026 11:02:05 -0700
+Message-ID: <20261127110205.009@untrusted-mailer.test>
+
+Please review the attached invoice immediately.

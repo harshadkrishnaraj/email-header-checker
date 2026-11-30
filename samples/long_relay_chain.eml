@@ -1,0 +1,18 @@
+Return-Path: <newsletter@partner-updates.test>
+Received: from mx1.receiver.test (mx1.receiver.test [192.0.2.50]) by mailstore.receiver.test; Fri, 27 Nov 2026 12:00:07 -0700
+Received: from edge-gw.receiver.test (edge-gw.receiver.test [192.0.2.49]) by mx1.receiver.test; Fri, 27 Nov 2026 12:00:06 -0700
+Received: from forwarder3.cloud-relay.test (forwarder3.cloud-relay.test [198.51.100.73]) by edge-gw.receiver.test; Fri, 27 Nov 2026 12:00:05 -0700
+Received: from forwarder2.cloud-relay.test (forwarder2.cloud-relay.test [198.51.100.72]) by forwarder3.cloud-relay.test; Fri, 27 Nov 2026 12:00:04 -0700
+Received: from forwarder1.cloud-relay.test (forwarder1.cloud-relay.test [198.51.100.71]) by forwarder2.cloud-relay.test; Fri, 27 Nov 2026 12:00:03 -0700
+Received: from spooler.partner-updates.test (spooler.partner-updates.test [203.0.113.20]) by forwarder1.cloud-relay.test; Fri, 27 Nov 2026 12:00:02 -0700
+Received: from internal-app.partner-updates.test (internal-app.partner-updates.test [203.0.113.10]) by spooler.partner-updates.test; Fri, 27 Nov 2026 12:00:01 -0700
+Authentication-Results: mx1.receiver.test;
+	spf=softfail smtp.mailfrom=partner-updates.test;
+	dkim=pass header.d=partner-updates.test;
+	dmarc=pass header.from=partner-updates.test
+From: Partner Digest <newsletter@partner-updates.test>
+To: Analyst <analyst@receiver.test>
+Subject: Monthly Industry Digest
+Date: Fri, 27 Nov 2026 12:00:00 -0700
+
+Monthly roundup content.

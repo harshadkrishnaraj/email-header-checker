@@ -21,3 +21,23 @@ python header_checker.py samples/domain_mismatch.eml --show-hops
 
 # Inspect a multi-hop forwarded sample
 python header_checker.py samples/long_relay_chain.eml --show-ho
+
+
+# Email Header & Spoofing Checker
+
+A lightweight Python CLI and local web dashboard for inspecting raw email headers and `.eml` files to detect domain mismatches, missing authentication headers, and suspicious relay chains.
+
+## Features
+
+- **CLI Header Analyzer**: Parses `.eml` files using Python's standard library (`email`, `argparse`) to evaluate `From`, `Reply-To`, `Return-Path`, `Authentication-Results`, and `Received` hops.
+- **Local Web Dashboard**: Serves a browser-based interface (`http.server`) to review all `.eml` fixtures in `samples/` and paste raw email headers for instant analysis.
+- **Zero External Dependencies**: Runs on Python 3.9+ using only built-in modules.
+
+## CLI Usage
+
+Run from the project root (`email-header-checker/`):
+
+```bash
+python header_checker.py samples/clean_email.eml
+python header_checker.py samples/domain_mismatch.eml
+python header_checker.py samples/long_relay_chain.eml
